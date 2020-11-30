@@ -42,6 +42,14 @@ General markdown file for the calculator.
 Test data file which can be used to test the audit tool or to perform calculations using audit tool.
 
 ## D. Report Structure
+1. Calculator name
+2. Date of Calculation
+3. Date of Audit
+4. Calculation number/Unique id 
+5. Actual Calculation Result
+6. Audit Calculation Result
+7. Comments
+
 
 
 
