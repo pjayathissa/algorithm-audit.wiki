@@ -33,7 +33,7 @@ There is only one function in the main python file for every calculator. Make su
 
 ## 8. Update the info file to include basic or any additional information about the calculator.
 
-## Things to Remember
+## 9. Things to Remember
 
 The Auditing tool project uses pep8 style for indentation. Flake8 has been used to enforce this as a GitHub action. The GitHub actions also contain security and safety python packages to ensure the files are safe. Please make sure to locally use these actions before pushing to GitHub. Below are the links that can be used:-
 
