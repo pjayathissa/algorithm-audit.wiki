@@ -26,5 +26,15 @@ a. Call the calculate function that you built in the calculator python file. Thi
 b. The validation python file has two more functions check_column() and validate(). The check column function is called to create the dataframe for the audit report. Pass all the columns from your dataset to it. The check_
 
 ## Things to Remember
-Follow pep8, use security,safety and flake8 as they are built actions in GitHub for this tool.
+1. The Auditing tool project uses pep8 style for indentation. Flake8 has been used to enforce this as a GitHub action. The GitHub actions also contain security and safety python packages to ensure the files are safe. Please make sure to locally use these actions before pushing to GitHub. Below are the links that can be used:-
+
+a.  https://vimeo.com/451737961   -- python developer guidelines -- password: waitemata
+
+b.  https://12factor.net/.  --- 12 factor app design principle the Heroku standard.
+
+c.  Packages:-
+  - Safety https://github.com/pyupio/safety on packages
+  - Bandit https://pypi.org/project/bandit/ on all code
+  - flake8 https://flake8.pycqa.org/en/latest/ for linting
+
 
