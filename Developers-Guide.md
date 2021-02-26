@@ -23,10 +23,19 @@ Inside the calculator python file write the calculator logic. Make sure your cal
 
 ## 5. Write the validation scripts
 a. Call the calculate function that you built in the calculator python file. This function needs to be called inside validation() function.
-b. The validation python file has two more functions check_column() and validate(). The check column function is called to create the dataframe for the audit report. Pass all the columns from your dataset to it. The check_
+b. The validation python file has two more functions check_column() and validate(). The check column function is called to create the data frame for the audit report. Pass all the columns from your dataset to it. The validate() function is used to check if the values passed are equal and if they are null.
+
+## 6. Write the internal demo unit testing 
+The unit testing for this tool is done using pytest. The test python file in the calculator folder contains the scripts used to test the auditing tool.
+
+## 7. Run the main function after testing is completed
+There is only one function in the main python file for every calculator. Make sure that function has same name as the calculator. This function calls the validation function and then converts it into a csv file.
+
+## 8. Update the info file to include basic or any additional information about the calculator.
 
 ## Things to Remember
-1. The Auditing tool project uses pep8 style for indentation. Flake8 has been used to enforce this as a GitHub action. The GitHub actions also contain security and safety python packages to ensure the files are safe. Please make sure to locally use these actions before pushing to GitHub. Below are the links that can be used:-
+
+The Auditing tool project uses pep8 style for indentation. Flake8 has been used to enforce this as a GitHub action. The GitHub actions also contain security and safety python packages to ensure the files are safe. Please make sure to locally use these actions before pushing to GitHub. Below are the links that can be used:-
 
 a.  https://vimeo.com/451737961   -- python developer guidelines -- password: waitemata
 
@@ -36,5 +45,4 @@ c.  Packages:-
   - Safety https://github.com/pyupio/safety on packages
   - Bandit https://pypi.org/project/bandit/ on all code
   - flake8 https://flake8.pycqa.org/en/latest/ for linting
-
 
