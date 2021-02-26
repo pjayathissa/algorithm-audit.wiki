@@ -4,7 +4,7 @@
 Clinical calculators are used by DHB and hospitals to make critical decisions related to people's health. This tool has been designed to be used as an auditing tool for clinical calculators and can also act as a calculator in its own capacity.
 
 ## B. How to Use
-coming soon
+Refer to how to use page on GitHub wiki.
 
 ## C. File Structure
 
